@@ -1,0 +1,8 @@
+/.build/
+/Build/
+/work/*
+!/work/.gitkeep
+/outputs/*.dmg
+.DS_Store
+node_modules/
+Resources/dictionary.sqlite

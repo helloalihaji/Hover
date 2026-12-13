@@ -1,0 +1,9 @@
+{
+  "name": "hover-audio",
+  "private": true,
+  "type": "module",
+  "description": "Cuelume interaction sound palette and reference specs for Hover",
+  "dependencies": {
+    "cuelume": "^0.2.8"
+  }
+}
