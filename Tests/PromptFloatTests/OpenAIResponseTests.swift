@@ -386,8 +386,8 @@ final class ProviderClientTests: XCTestCase {
             )
         }
 
-        XCTAssertEqual(result.0, ["EN", "PR", "VI"])
-        XCTAssertEqual(result.1, "PR")
+        XCTAssertEqual(result.0, ["EN", "FA", "VI"])
+        XCTAssertEqual(result.1, "FA")
         XCTAssertTrue(result.2.contains("Persian (Farsi)"))
         XCTAssertTrue(result.2.contains("overrides the language detected"))
     }

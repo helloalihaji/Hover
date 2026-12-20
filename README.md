@@ -6,8 +6,6 @@
 ![Platform: macOS 14+](https://img.shields.io/badge/platform-macOS%2014%2B-lightgrey.svg)
 ![Swift 6](https://img.shields.io/badge/Swift-6-orange.svg)
 
-> **About the name.** The app is called **Hover**: that is the app bundle (`Hover.app`), its display name, its menus and the DMG. It started out as **PromptFloat**, and some internal names still use that: the Swift package and target (`PromptFloat`), the bundle ID (`com.promptfloat.app`), the signing variable (`PROMPTFLOAT_SIGN_IDENTITY`) and the Keychain service name. These are the same app.
-
 Hover is a native SwiftUI + AppKit app that lives in the menu bar and has no Dock icon. It opens a small translucent window that stays on top of other windows. You write or paste text, or attach an image, then choose a prompt tab such as *Ask*, *Simplify*, *Polish* or *Summarize*, or one you made yourself. The request goes straight from your Mac to the AI provider you picked, and the answer appears as formatted Markdown. Hover has no server of its own.
 
 ---
@@ -28,6 +26,7 @@ Hover is a native SwiftUI + AppKit app that lives in the menu bar and has no Doc
 - [Troubleshooting](#troubleshooting)
 - [Privacy](#privacy)
 - [Uninstall](#uninstall)
+- [About the name](#about-the-name)
 - [License](#license)
 
 ---
@@ -66,7 +65,7 @@ Hover is a native SwiftUI + AppKit app that lives in the menu bar and has no Doc
 **Response languages**
 
 - In **Settings → Response Languages**, choose one or more of 15 languages: English, Persian, Vietnamese, Spanish, French, German, Arabic, Chinese (Simplified), Japanese, Korean, Russian, Portuguese, Turkish, Italian and Hindi.
-- The languages you pick appear as short codes in the composer, for example `EN`, `PR`, `VI`. Click a code, or scroll over the row, to switch.
+- The languages you pick appear as short codes in the composer, for example `EN`, `FA`, `VI`. Click a code, or scroll over the row, to switch.
 - The active language is added to every request as an explicit requirement. It overrides the language of your input, while code, identifiers, URLs and product names stay untranslated.
 
 **Providers**
@@ -285,7 +284,7 @@ SWIFTPM_MODULECACHE_OVERRIDE="$PWD/work/swiftpm-module-cache" \
 swift test --disable-sandbox
 ```
 
-`OpenAIResponseTests` covers how requests are built and replies are parsed for the different providers. `DictionaryEngineTests` looks up real words, so build `Resources/dictionary.sqlite` first or those tests will fail.
+`ProviderClientTests` (in `OpenAIResponseTests.swift`) covers how requests are built and replies are parsed for the different providers. `DictionaryEngineTests` looks up real words, so build `Resources/dictionary.sqlite` first or those tests will fail.
 
 ## Troubleshooting
 
@@ -316,6 +315,10 @@ swift test --disable-sandbox
    ```
 
    To delete API keys, open **Keychain Access** and search for `com.promptfloat.app.apikeys`.
+
+## About the name
+
+The app is called **Hover**: that is the app bundle (`Hover.app`), its display name, its menus and the DMG. It started out as **PromptFloat**, and some internal names still use that: the Swift package and target (`PromptFloat`), the bundle ID (`com.promptfloat.app`), the signing variable (`PROMPTFLOAT_SIGN_IDENTITY`) and the Keychain service name. These are the same app.
 
 ## License
 

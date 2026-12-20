@@ -354,7 +354,7 @@ struct SettingsView: View {
 
                 settingsSection(
                     title: "API Keys",
-                    footer: "Keys are saved locally in Application Support without macOS Keychain prompts."
+                    footer: "Keys are stored securely in the macOS Keychain on this Mac."
                 ) {
                     VStack(spacing: 0) {
                         ForEach(Array(AIProvider.allCases.enumerated()), id: \.element.id) { index, provider in

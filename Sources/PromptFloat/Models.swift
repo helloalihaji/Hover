@@ -131,7 +131,7 @@ enum AIResponseLanguage: String, CaseIterable, Codable, Identifiable, Sendable {
     var code: String {
         switch self {
         case .english: return "EN"
-        case .persian: return "PR"
+        case .persian: return "FA"
         case .vietnamese: return "VI"
         case .spanish: return "ES"
         case .french: return "FR"

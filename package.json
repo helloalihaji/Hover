@@ -3,6 +3,12 @@
   "private": true,
   "type": "module",
   "description": "Cuelume interaction sound palette and reference specs for Hover",
+  "license": "MIT",
+  "author": "Alireza Haji",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/helloalihaji/Hover.git"
+  },
   "dependencies": {
     "cuelume": "^0.2.8"
   }
